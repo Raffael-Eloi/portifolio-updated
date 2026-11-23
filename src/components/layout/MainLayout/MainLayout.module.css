@@ -20,3 +20,17 @@
   border-top: 1px solid var(--glass-border);
   margin-top: 4rem;
 }
+
+.verse {
+  max-width: 700px;
+  margin: 0 auto 1.5rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.verse cite {
+  display: block;
+  margin-top: 0.5rem;
+  font-style: normal;
+  font-weight: 600;
+}
