@@ -17,10 +17,10 @@ const HomePage: React.FC = () => {
     <MainLayout>
       <BasicInfoSection data={data.basicInfo} />
       <ExperienceSection data={data.experience} />
-      <SkillsSection data={data.skills} />
       <ProjectsSection data={data.projects} />
       <EducationSection data={data.education} />
       <CertificationsSection data={data.certifications} />
+      <SkillsSection data={data.skills} />
       <ArticlesSection
         data={data.articles}
         allArticlesUrl={data.basicInfo.contact.medium}
